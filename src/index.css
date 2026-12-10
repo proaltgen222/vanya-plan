@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #000000;
+  --surface: #17171a;
+  --surface-2: #222227;
+  --border: rgba(255, 255, 255, 0.08);
+  --text: #fafafa;
+  --muted: #9898a2;
+  --accent: #3e82f7;
+  --accent-soft: rgba(62, 130, 247, 0.16);
+  --mint: #4cd995;
+  --mint-soft: rgba(76, 217, 149, 0.15);
+  --coral: #ff7b89;
+  --coral-soft: rgba(255, 123, 137, 0.16);
+  --amber: #ffb84d;
+  --amber-soft: rgba(255, 184, 77, 0.16);
+  --nav-bg: rgba(25, 25, 30, 0.88);
+}
+
+[data-theme="light"] {
+  --bg: #f2f2f5;
+  --surface: #ffffff;
+  --surface-2: #ececf1;
+  --border: rgba(15, 18, 28, 0.08);
+  --text: #11131a;
+  --muted: #6c7080;
+  --accent: #0381fe;
+  --accent-soft: rgba(3, 129, 254, 0.12);
+  --mint: #16a364;
+  --mint-soft: rgba(22, 163, 100, 0.12);
+  --coral: #e5485b;
+  --coral-soft: rgba(229, 72, 91, 0.12);
+  --amber: #d98200;
+  --amber-soft: rgba(217, 130, 0, 0.12);
+  --nav-bg: rgba(255, 255, 255, 0.9);
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#root {
+  min-height: 100dvh;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "One UI Sans", "SamsungOne", "Roboto", -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.22s ease, color 0.22s ease;
+}
+
+input,
+textarea {
+  font-size: 16px !important;
+}
+
+.oneui-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 26px;
+}
+
+.oneui-pill-nav {
+  background-color: var(--nav-bg);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
+}
+
+.oneui-shell {
+  min-height: 100dvh;
+  padding-top: max(18px, env(safe-area-inset-top));
+  padding-bottom: calc(96px + env(safe-area-inset-bottom));
+  padding-left: max(16px, env(safe-area-inset-left));
+  padding-right: max(16px, env(safe-area-inset-right));
+}
