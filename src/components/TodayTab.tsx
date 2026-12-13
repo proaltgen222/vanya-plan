@@ -58,7 +58,7 @@ export function TodayTab({
 
       {/* Prominent «рядом» Action Card */}
       <a
-        href="https://whisper-2k21.netlify.app"
+        href="https://whisper-zzzl.netlify.app"
         target="_blank"
         rel="noopener noreferrer"
         className="oneui-card flex items-center justify-between gap-3 p-4 transition active:scale-[0.98]"
